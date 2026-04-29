@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Café Dev ☕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>☕ Café Dev</h1>
+
+<div id="cadastroCliente">
+
+    <h2>Cadastro de Cliente</h2>
+
+    <form id="clienteForm">
+
+        <label>Nome:</label>
+        <input type="text" id="nome" required>
+
+        <label>Email:</label>
+        <input type="email" id="email" required>
+
+        <button type="submit">Cadastrar Cliente</button>
+
+    </form>
+</div>
+
+<div id="pesquisaCliente">
+
+    <h2>Buscar Cliente</h2>
+
+    <input type="number" id="clienteId" placeholder="ID do Cliente">
+
+    <button onclick="buscarCliente()">Buscar</button>
+    <button onclick="excluirCliente()">Excluir</button>
+
+    <div id="resultadoCliente"></div>
+
+</div>
+
+<div id="cadastroPedido">
+
+    <h2>Cadastro de Pedido</h2>
+
+    <form id="pedidoForm">
+
+        <label>Descrição:</label>
+        <input type="text" id="descricao" required>
+
+        <label>Valor:</label>
+        <input type="number" id="valorTotal" required>
+
+        <label>ID do Cliente:</label>
+        <input type="number" id="pedidoClienteId" required>
+
+        <button type="submit">Cadastrar Pedido</button>
+
+    </form>
+</div>
+
+<div id="pesquisaPedido">
+
+    <h2>Buscar Pedido</h2>
+
+    <input type="number" id="pedidoId" placeholder="ID do Pedido">
+
+    <button onclick="buscarPedido()">Buscar</button>
+    <button onclick="excluirPedido()">Excluir</button>
+
+    <div id="resultadoPedido"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
